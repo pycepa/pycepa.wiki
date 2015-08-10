@@ -13,6 +13,9 @@ Currently the only dependency is the "pyOpenSSL" library, which when installed, 
 sudo pip install -r requirements.txt
 ```
 
+## Running PyTor
+Please see the PyTor Usage Page **todo**
+
 ## Known Issues
 **todo**
 
