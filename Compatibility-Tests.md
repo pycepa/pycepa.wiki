@@ -2,7 +2,7 @@
 
 ***TODO: This table needs filling in***
 
-| Operating System | Distribution | Version | Architecture | uname -a | python -V | Working? |
+| Operating System | Distribution | Version | Arch | uname | python -V | Working? |
 |------------------|--------------|---------|--------------|----------|-----------|----------|
 | Linux | Ubuntu | 15.04 | x86 | ??? | ??? | ??? |
 | Linux | Ubuntu | 15.04 | x86_64 | ??? | ??? | ??? |
