@@ -3,7 +3,7 @@
 ***TODO: This table needs filling in once tests are ran***
 
 | Operating System | Distribution | Version | Arch | uname -a | python -V | Working? | Date |
-|------------------|--------------|---------|--------------|----------|-----------|----------|
+|------------------|--------------|---------|--------------|----------|-----------|----------|----------|
 | Linux | Ubuntu | 15.04 | x86 | ??? | ??? | ??? | ??? |
 | Linux | Ubuntu | 15.04 | x86_64 | ??? | ??? | ??? | ??? |
 | Linux | Ubuntu | 14.04 | x86 | ??? | ??? | ??? | ??? |
