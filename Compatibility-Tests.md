@@ -1,8 +1,8 @@
 # This is where we list what it works on :)
 
-***TODO: This table needs filling in***
+***TODO: This table needs filling in once tests are ran***
 
-| Operating System | Distribution | Version | Arch | uname | python -V | Working? |
+| Operating System | Distribution | Version | Arch | uname -a | python -V | Working? |
 |------------------|--------------|---------|--------------|----------|-----------|----------|
 | Linux | Ubuntu | 15.04 | x86 | ??? | ??? | ??? |
 | Linux | Ubuntu | 15.04 | x86_64 | ??? | ??? | ??? |
@@ -23,3 +23,5 @@
 | Linux | CentOS | 6.5 | x86 | ??? | ??? | ??? |
 | Linux | CentOS | 5.10 | x86_64 | ??? | ??? | ??? |
 | Linux | CentOS | 5.10 | x86 | ??? | ??? | ??? |
+
+***TODO: Add more platforms (OSX builds, Windows builds, more Linux distributions) when a release milestone is hit at some point***
